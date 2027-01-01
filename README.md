@@ -52,16 +52,17 @@ for a successful exit, exactly N integer lines and two timing lines.
 Outputs: raw_times.csv, summary.csv, histogram_320_10.csv,
 terminal_output.log, run_info.json. Sample standard deviation uses n-1.
 
-The supplied dataset was measured on Debian 13 in a separate verification
-environment, because Alcatel-Lab was unavailable. Obtain the instructor's
-approval for the alternative or rerun the final executable on Alcatel-Lab.
-The supplied tables and histogram refer to the included dataset only.
+The supplied dataset was measured by Maab on her Linux Mint 22.3 virtual
+machine (VirtualBox), on 30 December 2026. All 750 runs completed.
+Alcatel-Lab was unavailable; obtain the instructor's approval for the
+alternative environment or repeat the measurements on Alcatel-Lab.
+The supplied tables and histogram refer to this dataset only.
 
 ## Team coordination
 
 Repository: https://github.com/Ebtehal04/ass451
 
-Use individual branches, descriptive commits and review the merged program
-before submission. The integrated revision in this ZIP has not been
-pushed to the shared repository. Each member should verify and commit
-their own contribution and understand the complete program for the demo.
+Use descriptive commits and review the merged program before submission.
+Check that the shared repository matches the tested source files. Each
+member should verify their contribution and understand the complete
+program for the demo.
